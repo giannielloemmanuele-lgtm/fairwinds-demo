@@ -15,7 +15,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Hero image is above the fold: preload it rather than lazy-loading it -->
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=2000&auto=format&fit=crop">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=2000&auto=format&fit=crop"
+        imagesrcset="https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=800&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=1200&auto=format&fit=crop 1200w, https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=2000&auto=format&fit=crop 2000w" imagesizes="100vw">
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -56,6 +57,10 @@
     <section class="hero" aria-labelledby="hero-title">
       <img class="hero-img"
            src="https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=2000&auto=format&fit=crop"
+           srcset="https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=800&auto=format&fit=crop 800w,
+                   https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=1200&auto=format&fit=crop 1200w,
+                   https://images.unsplash.com/photo-1588952917149-7ac721bbc1e0?q=80&w=2000&auto=format&fit=crop 2000w"
+           sizes="100vw"
            alt="Green clifftop at the Cliffs of Moher, high above the Atlantic Ocean"
            fetchpriority="high">
       <div class="hero-overlay" aria-hidden="true"></div>
