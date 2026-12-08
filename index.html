@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Concept / proposal only: keep it out of search engines -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Fairwinds B&amp;B, Doolin, Co. Clare (Concept Design)</title>
+  <meta name="description" content="Concept website for Fairwinds B&amp;B, guest accommodation in Doolin village on the Wild Atlantic Way, Co. Clare, Ireland.">
+  <meta name="theme-color" content="#0f3a56">
+
+  <!-- Google Fonts: Lora (serif headings) + Inter (sans-serif body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hero image is above the fold: preload it rather than lazy-loading it -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=1600&q=70">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip link for keyboard and screen-reader users -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Concept notice: makes clear this is a proposal, not the official site -->
+  <p class="concept-banner">Concept design by EG Web Studio — not the official Fairwinds B&amp;B website</p>
+
+  <!-- ============ HEADER (sticky) ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Fairwinds B&amp;B, back to top">
+        <span class="brand-name">Fairwinds</span>
+        <span class="brand-sub">B&amp;B · Doolin</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#explore">Explore</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a class="btn btn-small" href="#booking">Book direct</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-img"
+           src="https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=1600&q=70"
+           srcset="https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=800&q=70 800w,
+                   https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=1600&q=70 1600w,
+                   https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=2400&q=70 2400w"
+           sizes="100vw"
+           alt="Sheer sea cliffs on the Clare coast rising above the Atlantic Ocean"
+           fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Doolin · Co. Clare · Wild Atlantic Way</p>
+        <h1 id="hero-title">Fairwinds B&amp;B</h1>
+        <p class="hero-tagline">Your welcoming base in the heart of Doolin village, with trad music a short stroll away and the Cliffs of Moher just down the coast.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">Request a booking</a>
+          <a class="btn btn-ghost" href="#rooms">See the rooms</a>
+        </div>
+        <p class="hero-rating"><span class="rating-pill">9.4</span> Guest rating on booking platforms</p>
+      </div>
+    </section>
+
+    <!-- ============ 2. ROOMS ============ -->
+    <section class="section" id="rooms" aria-labelledby="rooms-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Stay</p>
+          <h2 id="rooms-title">Our rooms</h2>
+          <p class="section-lead">Three en-suite guest rooms, all on the ground floor.</p>
+        </header>
+
+        <div class="room-grid">
+          <!-- Room card: Deluxe Double -->
+          <article class="room-card reveal">
+            <div class="media">
+              <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=70"
+                   alt="Bright double bedroom with crisp white linen and soft natural light"
+                   loading="lazy" decoding="async" width="900" height="600">
+            </div>
+            <div class="room-body">
+              <h3>Deluxe Double Room</h3>
+              <p class="room-tag">With a view</p>
+              <ul class="feature-list">
+                <li>En-suite private bathroom</li>
+                <li>Flat-screen TV</li>
+                <li>Tea &amp; coffee facilities</li>
+                <li>Ground floor</li>
+              </ul>
+              <a class="btn btn-outline" href="#booking" data-room="Deluxe Double Room">Request this room</a>
+            </div>
+          </article>
+
+          <!-- Room card: Deluxe Triple -->
+          <article class="room-card reveal">
+            <div class="media">
+              <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=70"
+                   alt="Cosy guest bedroom with neatly made bed, cushions and bedside lamp"
+                   loading="lazy" decoding="async" width="900" height="600">
+            </div>
+            <div class="room-body">
+              <h3>Deluxe Triple Room</h3>
+              <p class="room-tag">Room for three</p>
+              <ul class="feature-list">
+                <li>En-suite private bathroom</li>
+                <li>Flat-screen TV</li>
+                <li>Tea &amp; coffee facilities</li>
+                <li>Ground floor</li>
+              </ul>
+              <a class="btn btn-outline" href="#booking" data-room="Deluxe Triple Room">Request this room</a>
+            </div>
+          </article>
+
+          <!-- Room card: Family -->
+          <article class="room-card reveal">
+            <div class="media">
+              <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=70"
+                   alt="Spacious, calm bedroom with a large bed and warm neutral tones"
+                   loading="lazy" decoding="async" width="900" height="600">
+            </div>
+            <div class="room-body">
+              <h3>Family Rooms</h3>
+              <p class="room-tag">Children welcome</p>
+              <ul class="feature-list">
+                <li>En-suite private bathroom</li>
+                <li>Flat-screen TV</li>
+                <li>Tea &amp; coffee facilities</li>
+                <li>Ground floor</li>
+              </ul>
+              <a class="btn btn-outline" href="#booking" data-room="Family Room">Request this room</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Breakfast note: honest, and turned into a positive -->
+        <p class="note reveal">
+          <strong>Please note:</strong> breakfast is not served at Fairwinds, but there are several breakfast spots within walking distance in Doolin.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 3. AMENITIES ============ -->
+    <section class="section section-tint" id="amenities" aria-labelledby="amenities-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Comforts</p>
+          <h2 id="amenities-title">Amenities</h2>
+        </header>
+
+        <!-- Inline SVG icons: no extra requests, inherit colour via currentColor -->
+        <ul class="amenity-grid">
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg>
+            <span>Free Wi-Fi</span>
+          </li>
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+            <span>Free private parking</span>
+          </li>
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-8M12 13c-4 0-6-3-6-7 4 0 6 3 6 7ZM12 13c4 0 6-3 6-7-4 0-6 3-6 7ZM5 21h14"/></svg>
+            <span>Garden</span>
+          </li>
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18L12 4 3 10ZM6 10v10M18 10v10M3 20h18M9 15h6"/></svg>
+            <span>Terrace</span>
+          </li>
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="2"/><path d="M9 7V4h6v3M9 11v5M15 11v5"/></svg>
+            <span>Luggage storage</span>
+          </li>
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3ZM18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9L18 15Z"/></svg>
+            <span>Daily housekeeping</span>
+          </li>
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h13v4H3zM19 14v4M19 10a3 3 0 0 0-3-3M4 4l16 16"/></svg>
+            <span>Non-smoking</span>
+          </li>
+          <li class="amenity reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3zM3 8l2-4h14l2 4M9 12h6"/></svg>
+            <span>En-suite rooms, ground floor</span>
+          </li>
+        </ul>
+
+        <!-- House rules, kept short -->
+        <dl class="house-rules reveal" aria-label="House rules">
+          <div><dt>Check-in</dt><dd>16:00 – 20:00</dd></div>
+          <div><dt>Check-out</dt><dd>By 11:00</dd></div>
+          <div><dt>Children</dt><dd>Welcome</dd></div>
+          <div><dt>Pets</dt><dd>Not allowed</dd></div>
+          <div><dt>Minimum check-in age</dt><dd>18</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 4. EXPLORE DOOLIN ============ -->
+    <section class="section" id="explore" aria-labelledby="explore-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Wild Atlantic Way</p>
+          <h2 id="explore-title">Explore Doolin</h2>
+          <p class="section-lead">Some of the west of Ireland's best-loved places are on the doorstep.</p>
+        </header>
+
+        <div class="explore-grid">
+          <article class="explore-card reveal">
+            <div class="media">
+              <img src="https://images.unsplash.com/photo-1564959130747-897fb406b9af?auto=format&fit=crop&w=800&q=70"
+                   alt="Dramatic cliffs dropping into the Atlantic on the west coast of Ireland"
+                   loading="lazy" decoding="async" width="800" height="560">
+            </div>
+            <div class="explore-body">
+              <span class="distance">9 km</span>
+              <h3>Cliffs of Moher</h3>
+              <p>Ireland's famous sea cliffs, a short drive along the coast.</p>
+            </div>
+          </article>
+
+          <article class="explore-card reveal">
+            <div class="media">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70"
+                   alt="Calm open sea meeting the shoreline under a soft sky"
+                   loading="lazy" decoding="async" width="800" height="560">
+            </div>
+            <div class="explore-body">
+              <span class="distance">3 km</span>
+              <h3>Aran Islands ferry</h3>
+              <p>Doolin Ferry Port, with boats to the Aran Islands.</p>
+            </div>
+          </article>
+
+          <article class="explore-card reveal">
+            <div class="media">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                   alt="Wide, rugged green landscape stretching to distant hills"
+                   loading="lazy" decoding="async" width="800" height="560">
+            </div>
+            <div class="explore-body">
+              <span class="distance">33 km</span>
+              <h3>The Burren</h3>
+              <p>The striking limestone landscape of north Clare.</p>
+            </div>
+          </article>
+
+          <article class="explore-card reveal">
+            <div class="media">
+              <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=70"
+                   alt="Warmly lit traditional pub interior with a wooden bar"
+                   loading="lazy" decoding="async" width="800" height="560">
+            </div>
+            <div class="explore-body">
+              <span class="distance">A few minutes' walk</span>
+              <h3>Trad music pubs</h3>
+              <p>Doolin's traditional Irish music pubs, steps from your door.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. LOCATION ============ -->
+    <section class="section section-tint" id="location" aria-labelledby="location-title">
+      <div class="container location-grid">
+        <div class="location-text reveal">
+          <p class="eyebrow">Find us</p>
+          <h2 id="location-title">Location</h2>
+          <address>
+            Fairwinds B&amp;B<br>
+            Toomullin, Doolin<br>
+            Co. Clare, Ireland
+          </address>
+          <p>In Doolin village, on the Wild Atlantic Way. Free private parking on site.</p>
+          <a class="btn btn-outline" href="https://www.openstreetmap.org/?mlat=53.0165&amp;mlon=-9.3800#map=14/53.0165/-9.3800" target="_blank" rel="noopener">Open larger map<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+        <!-- OpenStreetMap embed centred on Doolin village (not a pinpoint of the property) -->
+        <div class="map-wrap reveal">
+          <iframe
+            title="Map of Doolin village, Co. Clare"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-9.4150%2C53.0010%2C-9.3450%2C53.0320&amp;layer=mapnik&amp;marker=53.0165%2C-9.3800"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. BOOKING REQUEST ============ -->
+    <section class="section section-ocean" id="booking" aria-labelledby="booking-title">
+      <div class="container booking-wrap">
+        <header class="section-head reveal">
+          <span class="badge">Book direct: no platform fees</span>
+          <h2 id="booking-title">Request a booking</h2>
+          <p class="section-lead">Tell us your dates and we'll get back to you to confirm availability.</p>
+        </header>
+
+        <!-- Demo form: data is NOT sent anywhere (handled in script.js) -->
+        <form class="booking-form reveal" id="booking-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="checkin">Check-in date</label>
+              <input type="date" id="checkin" name="checkin" required>
+            </div>
+            <div class="field">
+              <label for="checkout">Check-out date</label>
+              <input type="date" id="checkout" name="checkout" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="room">Room type</label>
+              <select id="room" name="room" required>
+                <option value="">Choose a room</option>
+                <option>Deluxe Double Room</option>
+                <option>Deluxe Triple Room</option>
+                <option>Family Room</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <input type="number" id="guests" name="guests" min="1" max="10" value="2" inputmode="numeric" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message <span class="optional">(optional)</span></label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+
+          <!-- Error summary, announced to screen readers -->
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+
+          <button class="btn btn-primary btn-block" type="submit">Send booking request</button>
+          <p class="form-hint">Check-in 16:00–20:00 · Check-out by 11:00 · Minimum check-in age 18</p>
+        </form>
+
+        <!-- Confirmation shown after submit -->
+        <div class="confirmation" id="confirmation" tabindex="-1" hidden>
+          <h3>Thank you!</h3>
+          <p>Your booking request has been received. We'll be in touch by email to confirm availability.</p>
+          <p class="demo-note">(Concept demo: no data was sent.)</p>
+          <button class="btn btn-outline-light" type="button" id="new-request">Make another request</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 7. FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Fairwinds B&amp;B</p>
+        <p>Fairwinds Guest Accommodation<br>Toomullin, Doolin, Co. Clare, Ireland</p>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <!-- Placeholder contact details: to be replaced with the owners' real ones -->
+        <p>Phone: +353 (0)00 000 0000<br>Email: hello@example.com</p>
+      </div>
+      <div class="footer-rating">
+        <span class="rating-badge"><strong>9.4</strong> guest rating</span>
+        <p class="small">Rating from booking platforms</p>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p>Concept design prepared for Fairwinds B&amp;B by EG Web Studio — not the official website. Placeholder photos — your own photos will be used.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
